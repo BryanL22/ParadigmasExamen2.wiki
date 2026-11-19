@@ -14,7 +14,7 @@ Código e instrucciones de instalación: [README del repositorio](https://github
 | 3. Patrones GoF | Diagrama de clases con patrones | [dominio3.png](archivos/dominio3.png) |
 | 3. Patrones GoF | Informe de patrones | [actividad3.pdf](archivos/actividad3.pdf) |
 | 4. Pruebas y documentación | Resumen del análisis con SonarQube | [sonarqube.png](archivos/sonarqube.png) |
-| 5. Video de sustentación | video5 | *pendiente* |
+| 5. Video de sustentación | video5 | [video5.mp4](https://github.com/BryanL22/ParadigmasExamen2/releases/download/video5/video5.mp4) |
 
 ## 1. Arquitectura original
 
