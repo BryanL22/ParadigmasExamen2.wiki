@@ -48,4 +48,4 @@ Análisis con SonarQube 9.9 LTS Community: **Quality Gate aprobado**, con 0 bugs
 
 ## 5. Video de sustentación
 
-*El video (video5) se agregará aquí.*
+https://github.com/BryanL22/ParadigmasExamen2/releases/download/video5/video5.mp4
