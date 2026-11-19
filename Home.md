@@ -1,1 +1,49 @@
-Welcome to the ParadigmasExamen2 wiki!
+# Exámenes de Sangre: Arquitectura Hexagonal + patrones GoF
+
+Refactorización del proyecto [WolframDev/ParadigmasExamen2](https://github.com/WolframDev/ParadigmasExamen2) hacia **Arquitectura Hexagonal (Ports & Adapters)** con los patrones **Builder** (creacional), **Facade** (estructural) y **Observer** (comportamiento).
+
+Código e instrucciones de instalación: [README del repositorio](https://github.com/BryanL22/ParadigmasExamen2#readme).
+
+## Entregables
+
+| Actividad | Entregable | Archivo |
+|---|---|---|
+| 1. Análisis del proyecto original | Diagnóstico y diagrama de arquitectura actual | [actividad1.pdf](archivos/actividad1.pdf) |
+| 2. Refactorización a Arquitectura Hexagonal | Diagrama de dominio | [dominio2.png](archivos/dominio2.png) |
+| 2. Refactorización a Arquitectura Hexagonal | Diagrama de arquitectura | [arquitectura2.png](archivos/arquitectura2.png) |
+| 3. Patrones GoF | Diagrama de clases con patrones | [dominio3.png](archivos/dominio3.png) |
+| 3. Patrones GoF | Informe de patrones | [actividad3.pdf](archivos/actividad3.pdf) |
+| 4. Pruebas y documentación | Resumen del análisis con SonarQube | *pendiente* |
+| 5. Video de sustentación | video5 | *pendiente* |
+
+## 1. Arquitectura original
+
+![Arquitectura original](archivos/arquitectura1.png)
+
+## 2. Arquitectura Hexagonal
+
+### Modelo de dominio (dominio2)
+![dominio2](archivos/dominio2.png)
+
+### Arquitectura de la solución (arquitectura2)
+![arquitectura2](archivos/arquitectura2.png)
+
+## 3. Patrones GoF (dominio3)
+
+| Patrón | Categoría | Clases |
+|---|---|---|
+| Builder | Creacional | `ExamenSangre`, `ExamenSangre.Builder` |
+| Facade | Estructural | `GestionExamenesFacade` |
+| Observer | Comportamiento | `PublicadorEventos`, `ObservadorExamen`, `ObservadorBitacora`, `PrimaryController` |
+
+![dominio3](archivos/dominio3.png)
+
+## 4. Pruebas y SonarQube
+
+17 pruebas unitarias JUnit 5 (`mvn clean verify`), con cerca del 78 % de cobertura según JaCoCo.
+
+*La captura del resumen de SonarQube se agregará aquí.*
+
+## 5. Video de sustentación
+
+*El video (video5) se agregará aquí.*
