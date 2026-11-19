@@ -40,9 +40,9 @@ Código e instrucciones de instalación: [README del repositorio](https://github
 
 ## 4. Pruebas y SonarQube
 
-17 pruebas unitarias JUnit 5 (`mvn clean verify`), con cerca del 78 % de cobertura según JaCoCo.
+17 pruebas unitarias JUnit 5 (`mvn clean verify`). Cobertura de 96,1 % en SonarQube; el adaptador JavaFX queda excluido porque necesita la interfaz gráfica para probarse.
 
-Análisis con SonarQube 9.9 LTS Community: **Quality Gate aprobado**, con 0 bugs, 0 vulnerabilidades, 0 security hotspots, 0 code smells, calificación **A** en confiabilidad, seguridad y mantenibilidad, y 0 % de duplicación.
+Análisis con SonarQube 9.9 LTS Community: **Quality Gate aprobado**, con 0 bugs, 0 vulnerabilidades, 0 security hotspots, 0 code smells, 96,1 % de cobertura, calificación **A** en confiabilidad, seguridad y mantenibilidad, y 0 % de duplicación.
 
 ![Resumen SonarQube](archivos/sonarqube.png)
 
