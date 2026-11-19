@@ -13,7 +13,7 @@ Código e instrucciones de instalación: [README del repositorio](https://github
 | 2. Refactorización a Arquitectura Hexagonal | Diagrama de arquitectura | [arquitectura2.png](archivos/arquitectura2.png) |
 | 3. Patrones GoF | Diagrama de clases con patrones | [dominio3.png](archivos/dominio3.png) |
 | 3. Patrones GoF | Informe de patrones | [actividad3.pdf](archivos/actividad3.pdf) |
-| 4. Pruebas y documentación | Resumen del análisis con SonarQube | *pendiente* |
+| 4. Pruebas y documentación | Resumen del análisis con SonarQube | [sonarqube.png](archivos/sonarqube.png) |
 | 5. Video de sustentación | video5 | *pendiente* |
 
 ## 1. Arquitectura original
@@ -42,7 +42,9 @@ Código e instrucciones de instalación: [README del repositorio](https://github
 
 17 pruebas unitarias JUnit 5 (`mvn clean verify`), con cerca del 78 % de cobertura según JaCoCo.
 
-*La captura del resumen de SonarQube se agregará aquí.*
+Análisis con SonarQube 9.9 LTS Community: **Quality Gate aprobado**, con 0 bugs, 0 vulnerabilidades, 0 security hotspots, 0 code smells, calificación **A** en confiabilidad, seguridad y mantenibilidad, y 0 % de duplicación.
+
+![Resumen SonarQube](archivos/sonarqube.png)
 
 ## 5. Video de sustentación
 
